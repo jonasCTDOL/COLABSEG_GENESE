@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLABSEG - Perguntas Frequentes</title>
+    <style>
+        :root {
+            --cor-primaria: #2c3e50;
+            --cor-secundaria: #34495e;
+            --cor-destaque: #3498db;
+            --cor-alerta: #e74c3c;
+            --cinza-claro: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            color: var(--cor-primaria);
+            text-align: center;
+            border-bottom: 3px solid var(--cor-destaque);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        .secao {
+            margin: 30px 0;
+            padding: 20px;
+            border-radius: 8px;
+            background: var(--cinza-claro);
+        }
+
+        .alerta {
+            background: #fee;
+            border-left: 4px solid var(--cor-alerta);
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        h2 {
+            color: var(--cor-secundaria);
+            margin: 25px 0 15px;
+            font-size: 1.3em;
+        }
+
+        h3 {
+            color: var(--cor-primaria);
+            margin: 20px 0 10px;
+            font-size: 1.1em;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 15px 0;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        strong {
+            color: var(--cor-primaria);
+        }
+
+        a {
+            color: var(--cor-destaque);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .voltar-btn {
+            display: block;
+            width: 120px;
+            padding: 10px;
+            margin: 30px auto;
+            background: var(--cor-destaque);
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .voltar-btn:hover {
+            background: var(--cor-secundaria);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>PERGUNTAS E RESPOSTAS</h1>
+
+    <div class="secao">
+        <div class="alerta">
+            <h2>1º SUA COLABORAÇÃO É MUITO IMPORTANTE, MAS ATENÇÃO:</h2>
+            <p>EM CASO DE EMERGÊNCIA ESTE NÃO É O CAMINHO ADEQUADO.</p>
+            <p>Para emergência, ação imediata é requerida. Entre em contato pessoalmente, se possível, ou solicite atendimento pelos telefones:</p>
+            <ul>
+                <li>190 - Polícia Militar</li>
+                <li>192 – SAMU (Serviço de Atendimento Móvel de Urgência)</li>
+                <li>193 - Corpo de Bombeiros</li>
+                <li>191 - Polícia Rodoviária Federal</li>
+                <li>198 - Polícia Militar (Rodoviária Estadual)</li>
+            </ul>
+        </div>
+
+        <h2>FOI VÍTIMA DE UM CRIME, COMO PROCEDER?</h2>
+        <p>Se você foi vítima de um crime, acione IMEDIATAMENTE:</p>
+        <ul>
+            <li>Polícia Militar (190)</li>
+            <li>Polícia Rodoviária Federal (191)</li>
+        </ul>
+        <p>Registre a ocorrência em Delegacias Online de seu Estado ou procure a Delegacia de Polícia mais próxima.</p>
+    </div>
+
+    <div class="secao">
+        <h2>2º PARA COLABORAR EM SITUAÇÕES NÃO EMERGENCIAIS</h2>
+        
+        <h3>Preciso me identificar?</h3>
+        <ul>
+            <li>Para denúncia: Anonimato garantido</li>
+            <li>Outras colaborações: Você escolhe se identifica</li>
+            <li>Todos os dados são sigilosos e auditáveis</li>
+        </ul>
+
+        <h3>Como colaborar?</h3>
+        <p>Para denúncias de crimes/contravenções:</p>
+        <ul>
+            <li>Descreva detalhadamente (como, quando, onde)</li>
+            <li>Informe pessoas envolvidas</li>
+            <li>Anexe imagens/vídeos quando possível</li>
+        </ul>
+        
+        <p>Para outras colaborações:</p>
+        <ul>
+            <li>Preencha os campos específicos</li>
+            <li>Use o campo "OUTRAS COLABORAÇÕES"</li>
+        </ul>
+
+        <div class="alerta">
+            <p><strong>IMPORTANTE:</strong> <a href="bb.jpg" target="_blank" title="Abrir imagem de segurança">Clique aqui</a> para orientações de segurança e proteção de dados</p>
+        </div>
+
+        <h3>Posso denunciar qualquer tipo de crime ou contravenção?</h3>
+        <p>Sim, todas as denúncias serão encaminhadas ao setor responsável.</p>
+        <p><em>Em caso de emergência, consulte a seção 1º acima.</em></p>
+
+        <h3>Como acompanhar uma colaboração?</h3>
+        <ul>
+            <li>Use o número de protocolo fornecido</li>
+            <li>Acesse <a href="#">CONSULTAR COLABORAÇÃO</a></li>
+        </ul>
+
+        <h3>Quem pode denunciar?</h3>
+        <p>Qualquer cidadão com conhecimento dos fatos.</p>
+    </div>
+
+    <a href="https://colabseg.ctdol.com.br/hackathon" class="voltar-btn">Voltar</a>
+
+    <script>
+        // Função para suavizar scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

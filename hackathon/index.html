@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLABSEG - Interface Amigável</title>
+    <style>
+        /* ========== VARIÁVEIS CSS ========== */
+        :root {
+            --azul-escuro: #003366;
+            --azul-medio: #002244;
+            --azul-claro: #001122;
+            --cinza-claro: #f4f4f4;
+            --sombra: 0 4px 6px rgba(0,0,0,0.1);
+            --fonte-base: 16px;
+            --cor-texto: #333;
+            
+            /* Alto Contraste */
+            --hc-fundo: #000000;
+            --hc-texto: #FFFFFF;
+            --hc-borda: #FFFFFF;
+        }
+
+        /* ========== ESTILOS GERAIS ========== */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cinza-claro);
+            color: var(--cor-texto);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-size: var(--fonte-base);
+            transition: all 0.3s ease;
+        }
+
+        /* ========== CONTROLES DE ACESSIBILIDADE ========== */
+        .accessibility-controls {
+            position: fixed;
+            top: 120px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 8px;
+            background: rgba(255,255,255,0.9);
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: var(--sombra);
+        }
+
+        .accessibility-btn {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background: var(--azul-escuro);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .accessibility-btn:hover {
+            opacity: 0.9;
+            transform: scale(1.05);
+        }
+
+        /* ========== CABEÇALHO ========== */
+        header {
+            background-color: var(--azul-escuro);
+            color: white;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        header img {
+            height: 80px;
+            margin: 0 1rem;
+            border-radius: 5%;
+            object-fit: contain;
+        }
+
+        .header-content {
+            flex: 1;
+            text-align: center;
+            font-size: 1.5rem;
+            min-width: 300px;
+        }
+
+        /* ========== NAVEGAÇÃO ========== */
+        nav {
+            background: var(--azul-medio);
+            padding: 0.5rem;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover {
+            background: var(--azul-claro);
+            transform: translateY(-2px);
+        }
+
+        /* ========== CONTEÚDO PRINCIPAL ========== */
+        .container {
+            flex: 1;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: white;
+            box-shadow: var(--sombra);
+            border-radius: 8px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            padding: 1rem 0;
+        }
+
+        .card {
+            background: #e6e6e6;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--sombra);
+            transition: all 0.3s ease;
+            min-height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .card a {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--azul-escuro);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .card a:hover {
+            background: var(--azul-medio);
+        }
+
+        /* ========== RODAPÉ ========== */
+        footer {
+            background: var(--azul-escuro);
+            color: white;
+            padding: 2rem 1rem;
+            margin-top: auto;
+            text-align: center;
+        }
+
+        footer img {
+            height: 60px;
+            margin-bottom: 1rem;
+            border-radius: 5%;
+        }
+
+        /* ========== BANNER DE COOKIES ========== */
+        #cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.9);
+            color: white;
+            padding: 15px;
+            z-index: 2000;
+            display: none;
+        }
+
+        .cookie-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* ========== ALTO CONTRASTE ========== */
+        body.alto-contraste {
+            background: var(--hc-fundo) !important;
+            color: var(--hc-texto) !important;
+        }
+
+        body.alto-contraste header,
+        body.alto-contraste nav,
+        body.alto-contraste footer {
+            background: var(--hc-fundo) !important;
+            border-color: var(--hc-borda) !important;
+        }
+
+        body.alto-contraste .card {
+            background: var(--hc-fundo) !important;
+            color: var(--hc-texto) !important;
+            border: 2px solid var(--hc-borda) !important;
+        }
+
+        body.alto-contraste a,
+        body.alto-contraste .accessibility-btn,
+        body.alto-contraste .card a {
+            color: var(--hc-texto) !important;
+            border-color: var(--hc-borda) !important;
+        }
+
+        body.alto-contraste nav a:hover {
+            background: var(--hc-borda) !important;
+            color: var(--hc-fundo) !important;
+        }
+
+        /* ========== RESPONSIVIDADE ========== */
+        @media (max-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .accessibility-controls {
+                top: auto;
+                bottom: 20px;
+                right: 50%;
+                transform: translateX(50%);
+            }
+            
+            header img {
+                height: 60px;
+            }
+            
+            .header-content {
+                font-size: 1.2rem;
+            }
+            
+            .cookie-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Controles de Acessibilidade -->
+    <div class="accessibility-controls">
+        <button class="accessibility-btn" onclick="toggleContrast()" aria-label="Alternar alto contraste">
+            Alto Contraste
+        </button>
+        <button class="accessibility-btn" onclick="changeFontSize('increase')" aria-label="Aumentar tamanho da fonte">
+            A+
+        </button>
+        <button class="accessibility-btn" onclick="changeFontSize('decrease')" aria-label="Diminuir tamanho da fonte">
+            A-
+        </button>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header>
+        <img src="brasaooficialcolorido.png" alt="Brasão da República">
+        <div class="header-content">
+            COLABSEG - Colaboração Responsável para Segurança Pública
+        </div>
+        <img src="COLABSEG LOGO_branca_fundo_trans.png" alt="Logo COLABSEG">
+    </header>
+
+    <!-- Navegação -->
+    <nav>
+        <div class="nav-container">
+            <a href="#">Início</a>
+            <a href="https://colabseg.ctdol.com.br/hackathon/faq.html">Perguntas Frequentes</a>
+            <a href="https://colabseg.ctdol.com.br/hackathon/consulta.php">Consultar Colaboração</a>
+            <a href="https://colabseg.ctdol.com.br/admin.php">Administrador</a>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <div class="container">
+        <h2>Bem-vindo ao COLABSEG</h2>
+        <p>Facilitamos a comunicação entre cidadãos e as forças de segurança pública.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Denúncia</h3>
+                <p>Registre sua denúncia de forma anônima</p>
+                <a href="https://colabseg.ctdol.com.br/hackathon/form_denuncia.html">Acessar</a>
+            </div>
+
+            <div class="card">
+                <h3>Solicitação de Serviço</h3>
+                <p>Solicite o serviço desejado</p>
+                <a href="https://colabseg.ctdol.com.br/hackathon/form_pedido.html">Acessar</a>
+            </div>
+
+            <div class="card">
+                <h3>Sugestão</h3>
+                <p>Registre sua sugestão</p>
+                <a href="https://colabseg.ctdol.com.br/hackathon/form_outro.html">Acessar</a>
+            </div>
+
+            <div class="card">
+                <h3>Elogio</h3>
+                <p>Registre seu elogio</p>
+                <a href="https://colabseg.ctdol.com.br/hackathon/form_elogio.html">Acessar</a>
+            </div>
+
+            <div class="card">
+                <h3>Possível Pessoa Desaparecida</h3>
+                <p>Registre localização da visualização</p>
+                <a href="https://colabseg.ctdol.com.br/hackathon/form_ppd.html">Acessar</a>
+            </div>
+
+            <div class="card">
+                <h3>Outros</h3>
+                <p>Registre aqui outras colaborações</p>
+                <a href="https://colabseg.ctdol.com.br/hackathon/form_outros.html">Acessar</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <img src="COR_E_BRANCA.png" alt="Logo MJSP">
+        <div>© 2025 COLABSEG - Todos os direitos reservados.</div>
+    </footer>
+
+    <!-- Banner de Cookies -->
+    <div id="cookie-banner">
+        <div class="cookie-content">
+            <p>Este site usa cookies para melhorar sua experiência. <a href="/politica-de-privacidade.html">Saiba mais</a></p>
+            <button id="accept-cookies">Aceitar</button>
+        </div>
+    </div>
+
+    <script>
+        // ========== GERENCIAMENTO DE PREFERÊNCIAS ==========
+        const savePreference = (key, value) => localStorage.setItem(key, value);
+        const getPreference = (key) => localStorage.getItem(key);
+
+        // ========== CONTROLE DE CONTRASTE ==========
+        function toggleContrast() {
+            const body = document.body;
+            const isHighContrast = !body.classList.contains('alto-contraste');
+            
+            body.classList.toggle('alto-contraste');
+            savePreference('altoContraste', isHighContrast);
+        }
+
+        // ========== CONTROLE DE TAMANHO DA FONTE ==========
+        function changeFontSize(action) {
+            const root = document.documentElement;
+            let currentSize = parseFloat(getComputedStyle(root).fontSize);
+            
+            currentSize = action === 'increase' 
+                ? Math.min(24, currentSize + 2) 
+                : Math.max(14, currentSize - 2);
+            
+            root.style.fontSize = `${currentSize}px`;
+            savePreference('fonteTamanho', currentSize);
+        }
+
+        // ========== CONTROLE DE COOKIES ==========
+        document.getElementById('accept-cookies').addEventListener('click', () => {
+            savePreference('cookiesAceitos', 'true');
+            document.getElementById('cookie-banner').style.display = 'none';
+        });
+
+        // ========== INICIALIZAÇÃO ==========
+        window.onload = () => {
+            // Carregar preferências
+            if(getPreference('altoContraste') === 'true') {
+                document.body.classList.add('alto-contraste');
+            }
+            
+            const tamanhoFonte = getPreference('fonteTamanho');
+            if(tamanhoFonte) {
+                document.documentElement.style.fontSize = `${tamanhoFonte}px`;
+            }
+
+            // Exibir banner de cookies
+            if(!getPreference('cookiesAceitos')) {
+                document.getElementById('cookie-banner').style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Arquivos de configuração com dados sensíveis
+config.php
+
+# Dependências do Composer
+vendor/
+composer.lock
+
+# Arquivos de log
+*.log
+logs/
+
+# Arquivos de sistema e de IDEs
+.DS_Store
+.idea/
+.vscode/

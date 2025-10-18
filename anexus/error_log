@@ -1,0 +1,30 @@
+[01-Nov-2024 07:34:31 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_email_teste.php on line 4
+[01-Nov-2024 07:34:31 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_email_teste.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_email_teste.php on line 4
+[01-Nov-2024 07:44:47 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:44:47 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:45:02 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:45:02 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:50:26 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:50:26 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:51:29 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:51:29 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 4
+[01-Nov-2024 07:52:24 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 9
+[01-Nov-2024 07:52:24 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php:9
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/anexus/enviar_selecionados.php on line 9

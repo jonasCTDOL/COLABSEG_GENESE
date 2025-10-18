@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <title>ColabSeg-V1</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --accessibility-bar-height: 50px;
+            --base-font-size: 16px;
+        }
+
+        html {
+            font-size: var(--base-font-size);
+        }
+
+        .accessibility-bar {
+            z-index: 1030;
+            height: var(--accessibility-bar-height);
+        }
+
+        .header-adjustment {
+            margin-top: var(--accessibility-bar-height);
+        }
+
+        .logo {
+            height: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .accessibility-bar {
+                height: auto;
+                min-height: var(--accessibility-bar-height);
+            }
+            
+            .header-adjustment {
+                margin-top: 0;
+            }
+        }
+
+        .high-contrast {
+            background-color: #000 !important;
+            color: #fff !important;
+        }
+
+        .high-contrast .btn-primary {
+            background-color: yellow !important;
+            color: #000 !important;
+            border-color: yellow !important;
+        }
+
+        .font-scale {
+            transition: font-size 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-scale">
+    <!-- Barra de Acessibilidade -->
+    <div class="accessibility-bar fixed-top bg-dark py-2">
+        <div class="container d-flex justify-content-end gap-2">
+            <button class="btn btn-sm btn-light" onclick="toggleContrast()">
+                Alto Contraste
+            </button>
+            <button class="btn btn-sm btn-light" onclick="increaseFontSize()">
+                A+
+            </button>
+            <button class="btn btn-sm btn-light" onclick="resetFontSize()">
+                A-
+            </button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-primary text-white py-4 header-adjustment">
+        <div class="container">
+            <div class="d-flex flex-column align-items-center">
+                <img src="colabseg.png" alt="Logo ColabSeg" class="logo mb-3">
+                <h1 class="h2 mb-0">ColabSeg-V1</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="my-5">
+        <div class="container">
+            <nav class="d-flex flex-column flex-md-row gap-2 justify-content-center">
+                <a href="form.html" class="btn btn-lg btn-primary px-4 py-2">Formulário</a>
+                <a href="consulta-colaboracao.html" class="btn btn-lg btn-primary px-4 py-2">Consulta</a>
+                <a href="administrador.html" class="btn btn-lg btn-primary px-4 py-2">Administrador</a>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-3">
+        <div class="container">
+            <p class="mb-0 text-center">&copy; 2024 ColabSeg</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Controle de Fonte
+        const minFontSize = 14;
+        const maxFontSize = 22;
+        const step = 2;
+
+        function increaseFontSize() {
+            let currentSize = parseInt(getComputedStyle(document.documentElement).fontSize);
+            if(currentSize < maxFontSize) {
+                document.documentElement.style.fontSize = (currentSize + step) + 'px';
+                localStorage.setItem('fontSize', currentSize + step);
+            }
+            updateAriaLive('Tamanho da fonte aumentado para ' + (currentSize + step) + 'px');
+        }
+
+        function resetFontSize() {
+            let currentSize = parseInt(getComputedStyle(document.documentElement).fontSize);
+            if(currentSize > minFontSize) {
+                document.documentElement.style.fontSize = (currentSize - step) + 'px';
+                localStorage.setItem('fontSize', currentSize - step);
+            }
+            updateAriaLive('Tamanho da fonte reduzido para ' + (currentSize - step) + 'px');
+        }
+
+        // Contraste
+        function toggleContrast() {
+            document.body.classList.toggle('high-contrast');
+            const isHighContrast = document.body.classList.contains('high-contrast');
+            localStorage.setItem('highContrast', isHighContrast);
+            updateAriaLive(isHighContrast ? 'Modo alto contraste ativado' : 'Modo alto contraste desativado');
+        }
+
+        // Acessibilidade
+        function updateAriaLive(message) {
+            const liveRegion = document.getElementById('aria-live');
+            liveRegion.textContent = message;
+            setTimeout(() => liveRegion.textContent = '', 3000);
+        }
+
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', () => {
+            // Carregar tamanho da fonte
+            const savedFontSize = localStorage.getItem('fontSize');
+            if(savedFontSize) {
+                document.documentElement.style.fontSize = savedFontSize + 'px';
+            }
+
+            // Carregar contraste
+            if(localStorage.getItem('highContrast') === 'true') {
+                document.body.classList.add('high-contrast');
+            }
+        });
+
+        // Ajuste do header
+        function adjustHeaderMargin() {
+            const header = document.querySelector('header');
+            const accessibilityBar = document.querySelector('.accessibility-bar');
+            
+            if(window.innerWidth <= 768) {
+                const barHeight = accessibilityBar.offsetHeight;
+                header.style.marginTop = `${barHeight}px`;
+            } else {
+                header.style.marginTop = null;
+            }
+        }
+
+        window.addEventListener('load', adjustHeaderMargin);
+        window.addEventListener('resize', adjustHeaderMargin);
+    </script>
+
+    <!-- Região ARIA Live -->
+   
+   <div id="aria-live" aria-live="polite" class="visually-hidden"></div>
+   
+   <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+</body>
+</html>

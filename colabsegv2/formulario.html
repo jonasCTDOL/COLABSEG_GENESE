@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Colaboração - COLABSEG V2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+</head>
+<body>
+    <!-- Controles de Acessibilidade -->
+    <div class="acessibilidade">
+        <button onclick="alterarFonte(1)">A+</button>
+        <button onclick="alterarFonte(-1)">A-</button>
+        <button onclick="alternarContraste()">Alto Contraste</button>
+    </div>
+
+    <main class="form-container">
+        <h1 id="main-title">Formulário de Colaboração</h1>
+        
+        <form action="salvar_colaboracao.php" method="post" aria-labelledby="main-title">
+            <fieldset>
+                <legend>Informações Básicas</legend>
+
+                <label for="termo_aceite" class="checkbox-label">
+                    <input type="checkbox" id="termo_aceite" name="termo_aceite" required>
+                    <span>Confirmo que esta informação não é emergencial</span>
+                </label>
+
+                <label for="tipo_colaboracao">Tipo de Colaboração:</label>
+                <select id="tipo_colaboracao" name="tipo_colaboracao" required>
+                    <option value="Denúncia">Denúncia</option>
+                    <option value="Elogio">Elogio</option>
+                    <option value="Solicitação NÃO EMERGENCIAL">Solicitação NÃO EMERGENCIAL</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Localização</legend>
+
+                <label for="map">Endereço:</label>
+                <div id="map" class="map" role="application" aria-label="Mapa para seleção de localização"></div>
+                <p id="lat-lng-display" class="location-display">Clique no mapa para selecionar o local</p>
+                <input type="hidden" id="latitude" name="latitude">
+                <input type="hidden" id="longitude" name="longitude">
+            </fieldset>
+
+            <fieldset>
+                <legend>Descrição</legend>
+
+                <label for="descricao">Escreva aqui a sua colaboração:</label>
+                <textarea id="descricao" name="descricao" rows="5" required></textarea>
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <script>
+        // Inicializa o mapa com uma visualização padrão no Brasil
+        var map = L.map('map').setView([-15.7941, -47.8825], 4);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18 }).addTo(map);
+
+        var marker;
+
+        // Tenta obter a localização do usuário
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(
+                function(position) {
+                    var userLat = position.coords.latitude;
+                    var userLng = position.coords.longitude;
+
+                    // Centraliza o mapa na localização do usuário
+                    map.setView([userLat, userLng], 13);
+
+                    // Adiciona um marcador na localização inicial do usuário
+                    marker = L.marker([userLat, userLng]).addTo(map);
+                    document.getElementById('latitude').value = userLat;
+                    document.getElementById('longitude').value = userLng;
+                    document.getElementById('lat-lng-display').textContent = 
+                        "Latitude: " + userLat.toFixed(6) + ", Longitude: " + userLng.toFixed(6);
+                },
+                function() {
+                    alert("Não foi possível acessar a localização. O mapa está centralizado no Brasil.");
+                }
+            );
+        } else {
+            alert("Geolocalização não suportada pelo navegador.");
+        }
+
+        // Atualiza o marcador ao clicar no mapa
+        map.on('click', function(e) {
+            var lat = e.latlng.lat;
+            var lng = e.latlng.lng;
+            document.getElementById('latitude').value = lat;
+            document.getElementById('longitude').value = lng;
+            document.getElementById('lat-lng-display').textContent = 
+                "Latitude: " + lat.toFixed(6) + ", Longitude: " + lng.toFixed(6);
+
+            if (marker) {
+                marker.setLatLng(e.latlng);
+            } else {
+                marker = L.marker(e.latlng).addTo(map);
+            }
+        });
+
+        // Funções de acessibilidade
+        function alterarFonte(tamanho) {
+            const corpo = document.body;
+            const estiloAtual = window.getComputedStyle(corpo).fontSize;
+            const novoTamanho = parseFloat(estiloAtual) + tamanho;
+            corpo.style.fontSize = novoTamanho + "px";
+        }
+
+        function alternarContraste() {
+            document.body.classList.toggle('alto-contraste');
+        }
+    </script>
+</body>
+</html>

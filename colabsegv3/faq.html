@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColabSeg V3 - FAQ</title>
+    <style>
+        /* Estilos Gerais - Mantidos do código anterior */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            font-size: 16px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Modo Alto Contraste */
+        body.high-contrast {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .high-contrast header, 
+        .high-contrast main, 
+        .high-contrast footer, 
+        .high-contrast label, 
+        .high-contrast h3 {
+            background-color: #000;
+            color: #fff;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .accessibility-buttons {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .accessibility-buttons button {
+            background-color: #0404B4;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            color: white;
+        }
+
+        /* Conteúdo Principal */
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Estilos do Accordion */
+        .faq-item {
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 15px;
+            text-align: left;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question:hover {
+            background-color: #45a049;
+        }
+
+        .faq-question::after {
+            content: '\002B';
+            font-size: 20px;
+            transition: transform 0.3s;
+        }
+
+        .faq-question.active::after {
+            content: '\2212';
+        }
+
+        .faq-answer {
+            padding: 0 15px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background-color: #f9f9f9;
+            border-radius: 0 0 5px 5px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #f1f1f1;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ColabSeg V3</h1>
+        <p>Perguntas Frequentes</p>
+        <div class="accessibility-buttons">
+            <button onclick="adjustFontSize(1)">A+</button>
+            <button onclick="adjustFontSize(-1)">A-</button>
+            <button onclick="toggleContrast()">Contraste</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">Como posso fazer uma denúncia anônima?</button>
+                <div class="faq-answer">
+                    <p>O anonimato é garantido por padrão. Basta preencher o formulário de colaboração sem marcar a opção "Não" no campo de anonimato. Seus dados pessoais não serão solicitados.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Quais tipos de arquivos posso anexar?</button>
+                <div class="faq-answer">
+                    <p>Você pode anexar qualquer tipo de arquivo, desde que cada arquivo não ultrapasse 35MB e o total de arquivos não exceda 10. Formatos aceitos: documentos, imagens, vídeos e áudios.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Como consultar o status de uma colaboração?</button>
+                <div class="faq-answer">
+                    <p>Acesse a opção "CONSULTAR Colaboração" no menu principal e informe o código de protocolo recebido ao enviar seu formulário.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Quanto tempo leva para uma resposta?</button>
+                <div class="faq-answer">
+                    <p>O tempo de resposta varia conforme a complexidade do caso. Denúncias urgentes são priorizadas e podem ter resposta em até 72 horas úteis.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 ColabSeg - Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Funções de Acessibilidade
+        function adjustFontSize(change) {
+            const currentSize = parseFloat(getComputedStyle(document.body).fontSize);
+            document.body.style.fontSize = `${currentSize + change}px`;
+        }
+
+        function toggleContrast() {
+            document.body.classList.toggle('high-contrast');
+        }
+
+        // Accordion Functionality
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                const answer = button.nextElementSibling;
+                
+                button.classList.toggle('active');
+                
+                if (button.classList.contains('active')) {
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    // Fecha outros itens abertos
+                    document.querySelectorAll('.faq-item').forEach(item => {
+                        if (item !== faqItem) {
+                            item.querySelector('.faq-question').classList.remove('active');
+                            item.querySelector('.faq-answer').style.maxHeight = null;
+                        }
+                    });
+                } else {
+                    answer.style.maxHeight = null;
+                }
+            });
+        });
+    </script>
+</body>
+</html>

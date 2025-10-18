@@ -1,0 +1,48 @@
+/* style.css */
+:root {
+    --bs-body-font-family: 'Arial', sans-serif;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+/* Acessibilidade */
+.high-contrast {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+.high-contrast header,
+.high-contrast footer {
+    background-color: #333 !important;
+}
+
+.high-contrast .btn-primary {
+    background-color: #008CBA !important;
+    border-color: #008CBA !important;
+}
+
+.accessibility-bar {
+    z-index: 1050; /* Acima do Bootstrap */
+}
+
+/* Ajustes de Responsividade */
+@media (max-width: 768px) {
+    .btn-lg {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    .accessibility-bar .container {
+        justify-content: center !important;
+    }
+}
+
+/* Garante visibilidade no alto contraste */
+.high-contrast .btn-light {
+    background-color: #fff !important;
+    color: #000 !important;
+    border: 2px solid #fff !important;
+}

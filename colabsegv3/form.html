@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColabSeg V3 - Formulário de Colaboração</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #f1f1f1;
+            text-align: center;
+            padding: 10px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        main {
+            margin: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="file"] {
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        #map {
+            width: 100%;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ColabSeg V3</h1>
+        <p>Formulário de Colaboração</p>
+    </header>
+    <main>
+        <form id="colaboracaoForm" action="processar_colaboracao.php" method="post" enctype="multipart/form-data">
+            <label for="termo_aceite">
+                <input type="checkbox" id="termo_aceite" name="termo_aceite" required> Termo de Aceite - Colaboração não emergencial
+            </label>
+
+            <label for="anonimato">Anonimato?</label>
+            <select id="anonimato" name="anonimato" required>
+                <option value="">Selecione...</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+
+            <div id="dadosContato" style="display: none;">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome">
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <label for="tipo_colaboracao">Tipo de Colaboração:</label>
+            <select id="tipo_colaboracao" name="tipo_colaboracao" required>
+                <option value="">Selecione...</option>
+                <option value="denuncia">Denúncia</option>
+                <option value="elogio">Elogio</option>
+                <option value="pedido">Pedido NÃO EMERGENCIAL</option>
+            </select>
+
+            <label for="localizacao">Localização (mapa clicável):</label>
+            <div id="map"></div>
+            <input type="hidden" name="coordenadas" id="coordenadas">
+            <input type="hidden" name="endereco" id="endereco">
+
+            <h3>Localização da Colaboração</h3>
+            <label for="rua">Rua:</label>
+            <input type="text" id="rua" name="rua" required>
+            <label for="numero">Número:</label>
+            <input type="text" id="numero" name="numero" required>
+            <label for="bairro">Bairro:</label>
+            <input type="text" id="bairro" name="bairro" required>
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade" required>
+            <label for="estado">Estado:</label>
+            <input type="text" id="estado" name="estado" required>
+            <label for="ponto_referencia">Ponto de Referência:</label>
+            <input type="text" id="ponto_referencia" name="ponto_referencia">
+            <label for="descricao">Descrição:</label>
+            <textarea id="descricao" name="descricao" required></textarea>
+
+            <label for="anexos">Anexos (máximo de 10 arquivos, 35MB cada):</label>
+            <input type="file" id="anexos" name="files[]" accept="*/*" multiple required>
+            
+            <button type="submit">Enviar Colaboração</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2024 ColabSeg - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script>
+        document.getElementById('anonimato').addEventListener('change', function() {
+            const dadosContato = document.getElementById('dadosContato');
+            dadosContato.style.display = (this.value === 'nao') ? 'block' : 'none';
+        });
+
+        // Configuração do mapa
+        const map = L.map('map').setView([-23.5505, -46.6333], 13); // Definindo a visão inicial em São Paulo
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '© OpenStreetMap'
+        }).addTo(map);
+
+        let marker;
+
+        // Função para obter a localização do usuário
+        function obterLocalizacao() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(position => {
+                    const { latitude, longitude } = position.coords;
+                    map.setView([latitude, longitude], 13); // Centraliza o mapa na localização do usuário
+                    marker = L.marker([latitude, longitude]).addTo(map);
+                    document.getElementById('coordenadas').value = `${latitude}, ${longitude}`;
+                }, () => {
+                    alert('Não foi possível obter a localização. O mapa será exibido na localização padrão.');
+                });
+            } else {
+                alert('Geolocalização não é suportada por este navegador.');
+            }
+        }
+
+        // Chama a função para obter a localização do usuário
+        obterLocalizacao();
+
+        // Adiciona um evento de clique no mapa
+        map.on('click', function(e) {
+            const coords = e.latlng;
+            if (marker) {
+                map.removeLayer(marker);
+            }
+            marker = L.marker([coords.lat, coords.lng]).addTo(map);
+            document.getElementById('coordenadas').value = `${coords.lat}, ${coords.lng}`;
+
+            // Geocodificação reversa para obter o endereço
+            fetch(`https://nominatim.openstreetmap.org/reverse?lat=${coords.lat}&lon=${coords.lng}&format=json`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data && data.address) {
+                        // Preenche os campos do formulário com os dados do endereço
+                        document.getElementById('rua').value = data.address.road || '';
+                        document.getElementById('bairro').value = data.address.neighbourhood || data.address.suburb || '';
+                        document.getElementById('cidade').value = data.address.city || data.address.town || data.address.village || '';
+                        document.getElementById('estado').value = data.address.state || '';
+                        document.getElementById('endereco').value = data.display_name; // Endereço completo
+                    }
+                })
+                .catch(error => console.error('Erro ao obter o endereço:', error));
+        });
+    </script>
+</body>
+</html>

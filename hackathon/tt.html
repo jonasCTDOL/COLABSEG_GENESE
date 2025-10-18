@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termo de Aceite - Formulário de Denúncia</title>
+    <style>
+        :root {
+            --cor-primaria: #2c3e50;
+            --cor-secundaria: #34495e;
+            --cor-destaque: #007bff;
+            --sombra: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 2rem;
+            background-color: #f9f9f9;
+            color: var(--cor-secundaria);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--sombra);
+        }
+
+        h1 {
+            color: var(--cor-primaria);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            border-bottom: 3px solid var(--cor-destaque);
+            padding-bottom: 1rem;
+        }
+
+        h2 {
+            color: var(--cor-primaria);
+            font-size: 1.5rem;
+            margin: 2rem 0 1rem;
+        }
+
+        h3 {
+            color: var(--cor-secundaria);
+            font-size: 1.25rem;
+            margin: 1.5rem 0 1rem;
+        }
+
+        p {
+            margin: 1rem 0;
+        }
+
+        ul {
+            padding-left: 2rem;
+            margin: 1rem 0;
+        }
+
+        li {
+            margin: 0.5rem 0;
+        }
+
+        .botoes {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            justify-content: flex-end;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: var(--cor-destaque);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .button.voltar {
+            background-color: #6c757d;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--sombra);
+        }
+
+        .button.voltar:hover {
+            background-color: #5a6268;
+        }
+
+        a {
+            color: var(--cor-destaque);
+            text-decoration: underline;
+        }
+
+        strong {
+            color: var(--cor-primaria);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                margin: 1rem;
+                padding: 0;
+            }
+            
+            .container {
+                padding: 1.5rem;
+            }
+            
+            h1 {
+                font-size: 1.75rem;
+            }
+            
+            .botoes {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Termo de Aceite para o Preenchimento de Formulário de Denúncia</h1>
+        
+        <section aria-labelledby="introducao">
+            <p id="introducao">Este termo estabelece as condições de uso para o preenchimento do formulário de denúncia. Ao preencher e submeter este formulário, você concorda com as condições descritas abaixo.</p>
+        </section>
+
+        <section aria-labelledby="anonimato">
+            <h2 id="anonimato">Anonimato e Identificação de Dados</h2>
+            <p>O preenchimento do formulário só pode ser realizado de forma anônima, garantindo a segurança do colaborador. Desta forma, seus dados pessoais e de localização não serão identificados em todo o processo. Qualquer relato ou anexo que possa conter a identificação do denunciante inviabiliza o tratamento da denúncia. Assim, consulte <a href="#dicas" aria-label="Dicas para colaboração segura">dicas para colaborar de forma segura</a>.</p>
+        </section>
+
+        <section aria-labelledby="sigilo">
+            <h2 id="sigilo">Sigilo e Privacidade</h2>
+            <p>Todos os registros submetidos ao ColabSeg serão classificados como sigilosos e acessados somente por pessoas autorizadas. Os dados serão tratados de forma segura, com medidas para garantir sua privacidade e proteger contra acessos não autorizados, em conformidade com a legislação vigente sobre proteção de dados (Lei Geral de Proteção de Dados (LGPD) &ndash; Lei n&ordm; 13.709/2018).</p>
+        </section>
+
+        <section aria-labelledby="rastreabilidade">
+            <h2 id="rastreabilidade">Rastreabilidade e Protocolo</h2>
+            <p>Após o envio do formulário, será gerado um PROTOCOLO de rastreabilidade, identificado por um número único (ID), que será informado ao usuário. Esse protocolo permite acompanhar o status do pedido e facilita o acesso a informações relacionadas ao registro caso haja necessidade de esclarecimentos.</p>
+        </section>
+
+        <section aria-labelledby="consentimento">
+            <h2 id="consentimento">Consentimento e Aceitação</h2>
+            <p>Ao clicar em "Aceito" e submeter este formulário, você declara estar ciente e de acordo com os termos apresentados, reconhecendo a coleta dos dados técnicos descritos e a classificação sigilosa das informações fornecidas.</p>
+        </section>
+
+        <section aria-labelledby="termos-destaque">
+            <h2 id="termos-destaque">SAIBA MAIS SOBRE OS TERMOS EM DESTAQUE</h2>
+            
+            <article aria-labelledby="anonimato-lei">
+                <h3 id="anonimato-lei">Anonimato e Dados Anonimizados</h3>
+                <p><strong>Lei n&ordm; 13.709/2018</strong></p>
+                <ul>
+                    <li><strong>Art. 5&ordm;, I</strong> &ndash; Dado pessoal: informação relacionada a pessoa natural identificada ou identificável.</li>
+                    <li><strong>Art. 5&ordm;, III</strong> &ndash; Dado anonimizado: aqueles que não podem ser relacionados a um titular identificável.</li>
+                    <li><strong>Art. 12, &sect;1&ordm;</strong> &ndash; Dados anonimizados não serão considerados dados pessoais, salvo se puderem ser revertidos.</li>
+                </ul>
+            </article>
+
+            <article aria-labelledby="sigilo-lei">
+                <h3 id="sigilo-lei">Sigilo e Dados Sigilosos</h3>
+                <ul>
+                    <li><strong>Art. 5&ordm;, II</strong> &ndash; Dado pessoal sensível: incluindo informações sobre origem racial, convicção religiosa, opinião política, saúde, entre outros.</li>
+                    <li><strong>Art. 7&ordm;</strong> &ndash; O tratamento de dados pessoais somente poderá ser realizado nas seguintes hipóteses:</li>
+                    <li><strong>Art. 7&ordm;, I</strong> &ndash; Mediante o fornecimento de consentimento pelo titular.</li>
+                    <li><strong>Art. 11&ordm;</strong> &ndash; Determinam hipóteses em que dados podem ser tratados com &ldquo;garantia de sigilo&rdquo;.</li>
+                </ul>
+            </article>
+        </section>
+
+        <div class="botoes">
+            
+            <a href="https://colabseg.ctdol.com.br/hackathon/form_denuncia.html" class="button voltar" aria-label="Voltar ao formulário">
+                Voltar
+            </a>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,110 @@
+[09-Feb-2025 08:29:06 America/Fortaleza] PHP Warning:  require(config.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/admin.php on line 3
+[09-Feb-2025 08:29:06 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/admin.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/admin.php on line 3
+[09-Feb-2025 08:29:35 America/Fortaleza] PHP Warning:  require(config.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/admin.php on line 3
+[09-Feb-2025 08:29:35 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/admin.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/admin.php on line 3
+[09-Feb-2025 08:31:03 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Feb-2025 08:55:39 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 4
+[09-Feb-2025 08:55:39 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 4
+[09-Feb-2025 08:55:55 America/Fortaleza] PHP Warning:  require(vendor/autoload.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 4
+[09-Feb-2025 08:55:55 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 4
+[18-Feb-2025 11:16:56 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Feb-2025 11:45:14 America/Fortaleza] PHP Warning:  Undefined array key "email" in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 86
+[18-Feb-2025 11:45:14 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ctdolc07_colabsegv3.auditorias' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php:33
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php(33): PDOStatement->execute(Array)
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php(91): registrarAuditoria(Object(PDO), 3, '123456', 'Atualizou o sta...', '38')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 33
+[18-Feb-2025 11:45:29 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ctdolc07_colabsegv3.auditorias' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php:122
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php(122): PDOStatement->execute(Array)
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php(126): obterRegistroDeAtividades(Object(PDO), '38')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 122
+[18-Feb-2025 11:46:57 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ctdolc07_colabsegv3.auditorias' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php:122
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php(122): PDOStatement->execute(Array)
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php(126): obterRegistroDeAtividades(Object(PDO), '38')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 122
+[18-Feb-2025 12:04:22 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Feb-2025 19:32:11 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Feb-2025 19:32:29 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ctdolc07_colabsegv3.users' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php:18
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php(18): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php(26): obterContagemRegistros(Object(PDO), 'users')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 18
+[18-Feb-2025 19:38:38 America/Fortaleza] PHP Warning:  Undefined array key "atendido" in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:38:38 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:39:23 America/Fortaleza] PHP Warning:  Undefined array key "Atendido" in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:39:23 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:40:14 America/Fortaleza] PHP Warning:  Undefined array key "atendido" in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:40:14 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:41:16 America/Fortaleza] PHP Warning:  Undefined array key "atendido" in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:41:16 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 82
+[18-Feb-2025 19:41:49 America/Fortaleza] PHP Warning:  Undefined array key "irrelevante" in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 83
+[18-Feb-2025 19:41:49 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 83
+[18-Feb-2025 19:46:46 America/Fortaleza] PHP Warning:  Undefined array key "atendida" in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 84
+[18-Feb-2025 19:46:46 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 84
+[18-Feb-2025 19:46:46 America/Fortaleza] PHP Warning:  Undefined array key "irrelevante" in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 85
+[18-Feb-2025 19:46:46 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/auditoria.php on line 85
+[18-Feb-2025 20:21:44 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 23 in /home3/ctdolc07/colabseg.ctdol.com.br/login.php on line 165
+[18-Feb-2025 20:21:48 America/Fortaleza] PHP Parse error:  Unclosed '{' on line 23 in /home3/ctdolc07/colabseg.ctdol.com.br/login.php on line 165
+[18-Feb-2025 20:25:52 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Feb-2025 20:26:28 America/Fortaleza] Erro ao processar recuperação: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reset_token' in 'field list'
+[18-Feb-2025 20:26:57 America/Fortaleza] Erro ao processar recuperação: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reset_token' in 'field list'
+[18-Feb-2025 20:42:13 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Feb-2025 09:05:05 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`ctdolc07_colabsegv3`.`consultas_log`, CONSTRAINT `consultas_log_ibfk_1` FOREIGN KEY (`id_consultado`) REFERENCES `colaboracoes` (`id`) ON DELETE CASCADE) in /home3/ctdolc07/colabseg.ctdol.com.br/consulta-prot.php:28
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/consulta-prot.php(28): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/consulta-prot.php on line 28
+[22-Feb-2025 21:12:30 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[22-Feb-2025 21:12:56 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[24-Feb-2025 20:17:53 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[25-Feb-2025 07:27:06 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[08-Mar-2025 12:45:48 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[08-Mar-2025 19:03:10 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[08-Mar-2025 19:03:26 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Mar-2025 15:31:03 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[10-Mar-2025 10:52:31 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[11-Mar-2025 17:09:42 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 10:04:08 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 11:02:22 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 11:35:35 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 14:34:22 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 15:50:08 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 15:53:03 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 17:44:31 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 18:15:44 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 21:51:42 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 23:38:20 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[19-Mar-2025 23:40:43 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[20-Mar-2025 00:58:06 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[20-Mar-2025 14:41:15 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[20-Mar-2025 14:42:43 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[02-Apr-2025 13:59:20 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[22-Apr-2025 14:03:29 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[22-Apr-2025 16:01:15 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[05-May-2025 12:53:16 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[27-Jun-2025 08:16:06 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[17-Jul-2025 09:46:17 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Oct-2025 10:03:19 America/New_York] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Oct-2025 10:03:57 America/New_York] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 299
+[09-Oct-2025 10:03:57 America/New_York] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/ctdolc07/colabseg.ctdol.com.br/detalhes.php on line 313
+[09-Oct-2025 11:38:52 America/New_York] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Oct-2025 12:59:06 America/New_York] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Oct-2025 15:23:07 America/New_York] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'

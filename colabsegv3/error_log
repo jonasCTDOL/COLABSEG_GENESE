@@ -1,0 +1,547 @@
+[01-Nov-2024 09:14:58 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:67
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(67): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 67
+[01-Nov-2024 09:16:44 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:70
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(70): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 70
+[01-Nov-2024 09:22:15 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ctdolc07_user_colabsegv3'@'localhost' (using password: YES) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:8
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(8): mysqli->__construct('localhost', 'ctdolc07_user_c...', Object(SensitiveParameterValue), 'ctdolc07_colabs...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 8
+[01-Nov-2024 09:23:02 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ctdolc07_user_colabsegv3'@'localhost' (using password: YES) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(12): mysqli->__construct('localhost', 'ctdolc07_user_c...', Object(SensitiveParameterValue), 'ctdolc07_colabs...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 12
+[01-Nov-2024 09:23:31 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:41
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(41): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 41
+[01-Nov-2024 09:25:05 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ctdolc07_user_colabsegv3'@'localhost' (using password: YES) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(12): mysqli->__construct('localhost', 'ctdolc07_user_c...', Object(SensitiveParameterValue), 'ctdolc07_colabs...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 12
+[01-Nov-2024 09:25:39 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:43
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(43): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 43
+[01-Nov-2024 09:27:48 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:43
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(43): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 43
+[01-Nov-2024 09:30:01 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:43
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(43): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 43
+[01-Nov-2024 09:31:38 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:43
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(43): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 43
+[01-Nov-2024 09:34:12 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ctdolc07_user_colabsegv3'@'localhost' (using password: YES) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(12): mysqli->__construct('localhost', 'ctdolc07_user_c...', Object(SensitiveParameterValue), 'ctdolc07_colabs...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 12
+[01-Nov-2024 09:34:36 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:66
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(66): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 66
+[01-Nov-2024 09:36:43 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:66
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(66): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 66
+[01-Nov-2024 09:39:02 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:66
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(66): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 66
+[01-Nov-2024 09:41:38 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:84
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(84): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 84
+[01-Nov-2024 09:42:34 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:84
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(84): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 84
+[01-Nov-2024 09:44:31 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:78
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(78): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 78
+[01-Nov-2024 09:46:27 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'seu_usuario'@'localhost' (using password: YES) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:8
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(8): mysqli->__construct('localhost', 'seu_usuario', Object(SensitiveParameterValue), 'ctdolc07_colabs...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 8
+[01-Nov-2024 09:57:29 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:83
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(83): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 83
+[01-Nov-2024 09:57:54 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:83
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(83): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 83
+[01-Nov-2024 09:58:26 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:87
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(87): mysqli->prepare('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 87
+[01-Nov-2024 10:01:59 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:89
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(89): mysqli_stmt->bind_param('issssssssssssss', 1, 'nao', 'jonas', '51985522891', 'max@gmail.com', 'denuncia', '-29.7610676, -5...', 'Rua Padre Santi...', '7', 'Fazenda S\xC3\xA3o Bo...', 'S\xC3\xA3o Leopoldo', 'Rio Grande do S...', 'loko', 'DESCRI\xC3\x87\xC3\x82O', '[]', '189.63.161.143')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 89
+[01-Nov-2024 10:02:54 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:90
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(90): mysqli_stmt->bind_param('issssssssssssss', 1, 'nao', 'jonas', '51985522891', 'max@gmail.com', 'denuncia', '-29.7610676, -5...', 'Rua Padre Santi...', '7', 'Fazenda S\xC3\xA3o Bo...', 'S\xC3\xA3o Leopoldo', 'Rio Grande do S...', 'loko', 'DESCRI\xC3\x87\xC3\x82O', '[]', '189.63.161.143')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 90
+[01-Nov-2024 10:02:59 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:90
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(90): mysqli_stmt->bind_param('issssssssssssss', 1, 'nao', 'jonas', '51985522891', 'max@gmail.com', 'denuncia', '-29.7610676, -5...', 'Rua Padre Santi...', '7', 'Fazenda S\xC3\xA3o Bo...', 'S\xC3\xA3o Leopoldo', 'Rio Grande do S...', 'loko', 'DESCRI\xC3\x87\xC3\x82O', '[]', '189.63.161.143')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 90
+[01-Nov-2024 10:07:23 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:90
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(90): mysqli_stmt->bind_param('issssssssssssss', 1, 'nao', 'jonas', '51985522891', 'max@gmail.com', 'denuncia', '-29.7610676, -5...', 'Rua Padre Santi...', '7', 'Fazenda S\xC3\xA3o Bo...', 'S\xC3\xA3o Leopoldo', 'Rio Grande do S...', 'loko', 'DESCRI\xC3\x87\xC3\x82O', '[]', '189.63.161.143')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 90
+[01-Nov-2024 10:47:16 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel1.php on line 70
+[01-Nov-2024 10:49:09 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel1.php on line 70
+[01-Nov-2024 11:31:31 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel1.php on line 70
+[01-Nov-2024 11:56:09 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel1.php on line 70
+[01-Nov-2024 11:59:39 America/Fortaleza] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 47
+[01-Nov-2024 12:00:38 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel1.php on line 70
+[01-Nov-2024 12:04:43 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 70
+[01-Nov-2024 12:06:10 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[02-Nov-2024 08:06:47 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php:14
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(14): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(32): obterColaboracoes(Object(PDO))
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php on line 14
+[02-Nov-2024 08:06:51 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php:14
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(14): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(32): obterColaboracoes(Object(PDO))
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php on line 14
+[02-Nov-2024 08:07:03 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php:14
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(14): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(32): obterColaboracoes(Object(PDO))
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php on line 14
+[02-Nov-2024 08:07:22 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'username' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php:14
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(14): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(32): obterColaboracoes(Object(PDO))
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php on line 14
+[02-Nov-2024 08:11:39 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'c.user_id' in 'on clause' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php:25
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(25): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php(43): obterColaboracoes(Object(PDO))
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php on line 25
+[02-Nov-2024 08:30:44 America/Fortaleza] PHP Warning:  Undefined array key "data" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 114
+[02-Nov-2024 08:30:44 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 114
+[02-Nov-2024 08:30:44 America/Fortaleza] PHP Warning:  Undefined array key "localizacao" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 115
+[02-Nov-2024 08:30:44 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 115
+[02-Nov-2024 08:43:36 America/Fortaleza] PHP Warning:  Undefined array key "login_time" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php on line 29
+[02-Nov-2024 08:43:57 America/Fortaleza] PHP Warning:  Undefined array key "login_time" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/admin.php on line 29
+[02-Nov-2024 09:44:06 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:12) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 18
+[02-Nov-2024 09:44:24 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:12) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 18
+[02-Nov-2024 09:44:38 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:12) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 15
+[02-Nov-2024 09:44:52 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:6) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 15
+[02-Nov-2024 09:45:23 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/login.php:6) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 15
+[02-Nov-2024 09:46:15 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/login.php:6) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 15
+[02-Nov-2024 09:47:14 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/login.php:6) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 15
+[02-Nov-2024 09:47:23 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/login.php:6) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 15
+[02-Nov-2024 09:48:00 America/Fortaleza] PHP Fatal error:  Cannot redeclare registrarAuditoria() (previously declared in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/login.php:10) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/config.php on line 15
+[02-Nov-2024 09:49:37 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[02-Nov-2024 09:49:53 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ctdolc07_colabsegv3.log_acoes' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:35
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(35): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 35
+[02-Nov-2024 09:51:01 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ctdolc07_colabsegv3.log_acoes' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:29
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(29): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 29
+[02-Nov-2024 09:51:32 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ctdolc07_colabsegv3.log_acoes' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:33
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 33
+[02-Nov-2024 10:11:04 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'denuncia_id' in 'where clause' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php:33
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php(33): PDOStatement->execute(Array)
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php(210): obterAuditoria(Object(PDO), '7')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 33
+[02-Nov-2024 10:13:31 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'denuncia_id' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php:46
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php(46): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 46
+[02-Nov-2024 10:15:21 America/Fortaleza] PHP Warning:  Undefined variable $message in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 188
+[02-Nov-2024 10:17:34 America/Fortaleza] PHP Warning:  file_get_contents([&quot;uploads/Captura de tela 2024-10-31 112216.png&quot;, &quot;uploads/Captura de tela 2024-11-01 081828.png&quot;]): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 15
+[02-Nov-2024 10:17:34 America/Fortaleza] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 34
+[02-Nov-2024 10:19:06 America/Fortaleza] PHP Warning:  Undefined variable $message in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 188
+[02-Nov-2024 10:41:50 America/Fortaleza] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php:21
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 21
+[02-Nov-2024 10:44:30 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "@", expecting ")" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 21
+[02-Nov-2024 10:45:22 America/Fortaleza] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php:21
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 21
+[02-Nov-2024 11:04:38 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel1.php on line 70
+[03-Nov-2024 09:55:39 America/Fortaleza] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:77
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php(77): mysqli_stmt->bind_param('issssssssssssss...', 1, 'nao', 'JONAS', '5198888888', 'JOANS@GMAIL.COM', 'pedido', '-29.87322818138...', 'NOME QUALQUE', '8', 'BAIRRO', 'N\xC3\x83O SEI', 'RS', 'NUNCA VI', 'DESCRI\xC3\x87A\xC3\x95', '["uploads\\/supo...', '189.63.161.134')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 77
+[03-Nov-2024 10:19:43 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php:129) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/processar_colaboracao.php on line 139
+[03-Nov-2024 10:24:25 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[03-Nov-2024 10:29:29 America/Fortaleza] PHP Warning:  Undefined variable $username in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/mapa.php on line 33
+[03-Nov-2024 10:29:29 America/Fortaleza] PHP Warning:  Undefined variable $login_time in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/mapa.php on line 33
+[03-Nov-2024 10:29:29 America/Fortaleza] PHP Warning:  Undefined variable $colaboracoes in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/mapa.php on line 66
+[03-Nov-2024 10:36:16 America/Fortaleza] PHP Fatal error:  Uncaught Error: Undefined constant "DB_HOST" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php:21
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes2.php on line 21
+[03-Nov-2024 10:55:26 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:114
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(114): PDOStatement->execute(Array)
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(119): obterAuditoria(Object(PDO), '10')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 114
+[03-Nov-2024 10:55:26 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:114
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(114): PDOStatement->execute(Array)
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(119): obterAuditoria(Object(PDO), '10')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 114
+[03-Nov-2024 10:55:32 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php:114
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(114): PDOStatement->execute(Array)
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php(119): obterAuditoria(Object(PDO), '11')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 114
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao_id in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 95
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:12:11 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao_id in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 95
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:14:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao_id in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 95
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:14:34 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao_id in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 95
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:16:39 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao_id in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 95
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:19:29 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao_id in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 95
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 99
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 100
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 101
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 102
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 11:21:33 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 103
+[03-Nov-2024 15:53:00 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[03-Nov-2024 16:01:41 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ctdolc07_colabsegv3.consultas_log' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:21
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(21): mysqli->prepare('INSERT INTO con...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 21
+[03-Nov-2024 16:02:33 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ctdolc07_colabsegv3.consultas_log' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:21
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(21): mysqli->prepare('INSERT INTO con...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 21
+[03-Nov-2024 16:04:08 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ctdolc07_colabsegv3.consultas_log' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:25
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(25): mysqli->prepare('INSERT INTO con...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 25
+[03-Nov-2024 16:04:12 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ctdolc07_colabsegv3.consultas_log' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:25
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(25): mysqli->prepare('INSERT INTO con...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 25
+[03-Nov-2024 16:04:19 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'ctdolc07_colabsegv3.consultas_log' doesn't exist in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:25
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(25): mysqli->prepare('INSERT INTO con...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 25
+[03-Nov-2024 16:05:25 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'tipo' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:35
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(35): mysqli->prepare('SELECT id, anon...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 35
+[03-Nov-2024 16:05:31 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'tipo' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:35
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(35): mysqli->prepare('SELECT id, anon...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 35
+[03-Nov-2024 16:06:13 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'tipo' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:40
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(40): mysqli->prepare('SELECT id, anon...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 40
+[03-Nov-2024 16:07:26 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'data_registro' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:35
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(35): mysqli->prepare('SELECT id, anon...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 35
+[03-Nov-2024 16:07:29 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'data_registro' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:35
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(35): mysqli->prepare('SELECT id, anon...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 35
+[03-Nov-2024 16:07:36 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'data_registro' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:35
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(35): mysqli->prepare('SELECT id, anon...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 35
+[03-Nov-2024 16:08:09 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'data_registro' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:40
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(40): mysqli->prepare('SELECT id, anon...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 40
+[04-Nov-2024 21:23:32 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[05-Nov-2024 13:52:59 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[05-Nov-2024 14:57:46 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'usuario'@'localhost' (using password: YES) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php:23
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php(23): mysqli->__construct('localhost', 'usuario', Object(SensitiveParameterValue), 'banco_de_dados')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php on line 23
+[05-Nov-2024 15:01:44 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ip' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php:44
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php(44): mysqli->query('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php on line 44
+[05-Nov-2024 15:02:18 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ip' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php:44
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php(44): mysqli->query('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php on line 44
+[05-Nov-2024 15:03:08 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ip' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php:49
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php(49): mysqli->query('INSERT INTO col...')
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_processar_colaboracao.php on line 49
+[05-Nov-2024 15:07:25 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 64
+[05-Nov-2024 15:10:56 America/Fortaleza] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/painel2.php on line 71
+[05-Nov-2024 15:17:17 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $username in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 77
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $login_time in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 77
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $data_inicio in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 81
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $data_fim in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 83
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $status in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 86
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $status in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 87
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $status in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 88
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $status in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 89
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $anonimato in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 93
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $anonimato in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 94
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $anonimato in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 95
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $tipo_colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 99
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $tipo_colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 100
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $tipo_colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 101
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $tipo_colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 102
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  Undefined variable $colaboracoes in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 118
+[05-Nov-2024 15:30:28 America/Fortaleza] PHP Warning:  foreach() argument must be of type array|object, null given in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/222.php on line 118
+[05-Nov-2024 17:15:41 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[06-Nov-2024 08:49:28 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[07-Nov-2024 07:38:35 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list'
+[07-Nov-2024 08:41:20 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(12): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(18): registrarAuditoria(Object(PDO), '3', '123456', 'Logout realizad...')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 12
+[07-Nov-2024 08:41:36 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(12): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(18): registrarAuditoria(Object(PDO), '3', '123456', 'Logout realizad...')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 12
+[07-Nov-2024 08:42:11 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(12): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(18): registrarAuditoria(Object(PDO), '3', '123456', 'Logout realizad...')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 12
+[07-Nov-2024 08:42:57 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(12): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(18): registrarAuditoria(Object(PDO), '3', '123456', 'Logout realizad...')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 12
+[07-Nov-2024 08:43:00 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(12): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(18): registrarAuditoria(Object(PDO), '3', '123456', 'Logout realizad...')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 12
+[07-Nov-2024 08:43:02 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(12): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(18): registrarAuditoria(Object(PDO), '3', '123456', 'Logout realizad...')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 12
+[07-Nov-2024 08:43:25 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'mensagem' in 'field list' in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:12
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(12): PDOStatement->execute()
+#1 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php(18): registrarAuditoria(Object(PDO), '3', '123456', 'Logout realizad...')
+#2 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 12
+[07-Nov-2024 08:45:19 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:17) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 31
+[07-Nov-2024 08:46:22 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[07-Nov-2024 08:46:25 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php:17) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/logout.php on line 31
+[07-Nov-2024 08:48:23 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Nov-2024 08:31:18 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[09-Nov-2024 08:41:19 America/Fortaleza] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/HML_detalhes.php on line 147
+[09-Nov-2024 09:49:08 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 93
+[09-Nov-2024 09:49:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 54
+[09-Nov-2024 09:49:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 55
+[09-Nov-2024 09:49:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 56
+[09-Nov-2024 09:49:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 57
+[09-Nov-2024 09:49:08 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 58
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Undefined variable $colaboracao in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 105
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 54
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 55
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 56
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 57
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 58
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 59
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 60
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 61
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 61
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 61
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 61
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 61
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 62
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 63
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 64
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 65
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 66
+[09-Nov-2024 09:56:42 America/Fortaleza] PHP Warning:  Trying to access array offset on value of type null in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/detalhes.php on line 67
+[10-Nov-2024 11:22:37 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[10-Nov-2024 13:21:08 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[10-Nov-2024 13:28:58 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[10-Nov-2024 14:06:48 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[10-Nov-2024 14:21:12 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[10-Nov-2024 14:30:14 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[10-Nov-2024 15:07:13 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[14-Nov-2024 11:31:36 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[15-Nov-2024 12:15:10 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[17-Nov-2024 23:49:30 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Nov-2024 00:06:21 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Nov-2024 09:46:54 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Nov-2024 11:54:56 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[23-Nov-2024 16:44:02 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[23-Nov-2024 16:44:02 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[23-Nov-2024 16:44:28 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[23-Nov-2024 16:44:50 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[01-Dec-2024 12:21:31 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[08-Dec-2024 08:54:02 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[14-Dec-2024 20:26:04 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[16-Dec-2024 13:04:27 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[16-Dec-2024 13:05:04 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[16-Dec-2024 15:06:47 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[16-Dec-2024 15:27:37 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "=" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/adm2.php on line 37
+[16-Dec-2024 15:52:06 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[18-Dec-2024 11:20:30 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[26-Dec-2024 15:57:09 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[02-Jan-2025 18:30:01 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[02-Jan-2025 18:47:49 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "=" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/adm2.php on line 16
+[02-Jan-2025 18:48:50 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "=" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/adm2.php on line 16
+[02-Jan-2025 18:48:52 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "=" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/adm2.php on line 16
+[02-Jan-2025 18:48:56 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "=" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/adm2.php on line 16
+[02-Jan-2025 18:49:32 America/Fortaleza] PHP Parse error:  syntax error, unexpected token "=" in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/adm2.php on line 16
+[28-Jan-2025 00:14:32 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[06-Feb-2025 00:03:31 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[08-Feb-2025 12:00:16 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[13-Feb-2025 11:42:15 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'
+[21-Feb-2025 21:43:28 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`ctdolc07_colabsegv3`.`consultas_log`, CONSTRAINT `consultas_log_ibfk_1` FOREIGN KEY (`id_consultado`) REFERENCES `colaboracoes` (`id`) ON DELETE CASCADE) in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php:28
+Stack trace:
+#0 /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php(28): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/colabsegv3/consultas_publi.php on line 28
+[25-Feb-2025 16:36:58 America/Fortaleza] Erro ao registrar auditoria: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'field list'

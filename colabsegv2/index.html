@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLABSEG - V2</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Open Graph para compartilhamento -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://colabseg.ctdol.com.br/colabsegv2/">
+    <meta property="og:title" content="COLABSEG - V2">
+    <meta property="og:description" content="Sistema de Colaboração para Segurança Pública com garantia de sigilo e anonimato conforme legislação brasileira.">
+    <meta property="og:image" content="https://colabseg.ctdol.com.br/colabsegv2/colabsegv2.png">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter Cards (caso compartilhe no Twitter) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="COLABSEG - V2">
+    <meta name="twitter:description" content="Sistema de Colaboração para Segurança Pública com garantia de sigilo e anonimato conforme legislação brasileira.">
+    <meta name="twitter:image" content="https://www.seusite.com.br/imagens/logo_colabseg.png">
+</head>
+<body>
+    <!-- Controles de Acessibilidade -->
+    <div class="acessibilidade">
+        <button onclick="alterarFonte(1)">A+</button>
+        <button onclick="alterarFonte(-1)">A-</button>
+        <button onclick="alternarContraste()">Alto Contraste</button>
+    </div>
+
+    <main>
+        <h1 id="main-title">Bem-vindo ao COLABSEG - V2</h1>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li>
+                    <button onclick="window.location.href='formulario.html'" aria-describedby="main-title">Preencher Colaboração</button>
+                </li>
+                <li>
+                    <button onclick="window.location.href='admin.php'" aria-describedby="main-title">Área do Administrador</button>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Texto sobre sigilo e anonimato -->
+        <section class="privacy-info">
+            <h2>Sigilo e Anonimato</h2>
+            <p>De acordo com a legislação brasileira, o sigilo e a proteção dos dados pessoais são direitos fundamentais assegurados tanto pela Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709/2018) quanto pela Constituição Federal. O formulário de colaboração do sistema ColabSeg V2 foi desenvolvido em conformidade com essas leis para garantir o sigilo e a segurança das informações fornecidas pelo cidadão.</p>
+
+            <p><strong>Sigilo e Anonimato:</strong> Ao preencher o formulário, o cidadão tem a garantia de que suas informações serão tratadas de forma confidencial e, sempre que possível, anônima, conforme exigido pelo art. 5º, inciso IX, da Constituição Federal, e de acordo com os princípios da LGPD de necessidade e finalidade. Apenas dados estritamente necessários são solicitados e processados para o cumprimento dos objetivos do sistema.</p>
+
+            <p><strong>Número Identificador para Custódia e Transparência:</strong> Para que haja acompanhamento e controle sobre a custódia dos dados, o sistema gera um número identificador único para cada formulário preenchido. Esse identificador serve exclusivamente para fins administrativos, permitindo que o cidadão acompanhe o status da sua colaboração sem comprometer seu anonimato.</p>
+
+            <p><strong>Proteção da Cadeia de Custódia dos Dados:</strong> A geração de um identificador para cada submissão permite um acompanhamento seguro e transparente da cadeia de custódia dos dados, assegurando que qualquer acesso, alteração ou uso da informação seja devidamente registrado, em conformidade com o art. 37 da LGPD. Esse registro é fundamental para garantir a integridade dos dados e para que qualquer violação de segurança possa ser detectada e remediada rapidamente.</p>
+
+            <p><strong>Direitos do Titular:</strong> O sistema permite que o cidadão tenha acesso aos seus direitos enquanto titular dos dados, como previstos na LGPD, incluindo a confirmação do tratamento de seus dados, a anonimização e a eliminação de informações desnecessárias.</p>
+
+            <p>Em resumo, o formulário do ColabSeg V2 está alinhado com a legislação brasileira, oferecendo ao cidadão o direito ao sigilo e anonimato, enquanto um número identificador proporciona transparência e integridade na gestão dos dados.</p>
+        </section>
+    </main>
+
+    <script>
+        // Função para aumentar e diminuir o tamanho da fonte
+        function alterarFonte(tamanho) {
+            const corpo = document.body;
+            const estiloAtual = window.getComputedStyle(corpo).fontSize;
+            const novoTamanho = parseFloat(estiloAtual) + tamanho;
+            corpo.style.fontSize = novoTamanho + "px";
+        }
+
+        // Função para alternar o modo de alto contraste
+        function alternarContraste() {
+            document.body.classList.toggle('alto-contraste');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+/* Reset básico */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos gerais */
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Contêiner principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Títulos */
+h1, h2, h3, h4 {
+    color: #004080;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+/* Acessibilidade */
+.acessibilidade {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background: #e6e6e6;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.acessibilidade button {
+    font-size: 1rem;
+    padding: 0.4em 0.8em;
+    cursor: pointer;
+    background-color: #004080;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.acessibilidade button:hover {
+    background-color: #003366;
+}
+
+/* Alto contraste */
+.alto-contraste {
+    background-color: #000;
+    color: #fff;
+}
+
+.alto-contraste a,
+.alto-contraste h1,
+.alto-contraste h2,
+.alto-contraste h3 {
+    color: #ffeb3b;
+}
+
+/* Links */
+a {
+    color: #004080;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Botões */
+button, .btn {
+    font-size: 1rem;
+    padding: 0.6em 1.2em;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    background-color: #004080;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: #003366;
+}
+
+/* Formulários */
+form {
+    max-width: 600px;
+    margin: 2em auto;
+    padding: 1.5em;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.5em;
+    color: #333;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form textarea,
+form select {
+    width: 100%;
+    padding: 0.8em;
+    margin-bottom: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #004080;
+    outline: none;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2em 0;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 0.8em;
+    text-align: left;
+}
+
+th {
+    background-color: #004080;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Menu de navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav button {
+    padding: 0.6em 1.2em;
+    background: #004080;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #003366;
+}
+
+/* Rodapé */
+footer {
+    background-color: #004080;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        padding: 0.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    form {
+        padding: 1rem;
+    }
+
+    .acessibilidade {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sigilo e Anonimato - ColabSeg V2</title>
+
+    <!-- Open Graph para compartilhamento -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://colabseg.ctdol.com.br/colabsegv3/">
+    <meta property="og:title" content="COLABSEG - V3">
+    <meta property="og:description" content="Sistema de Colaboração para Segurança Pública com garantia de sigilo e anonimato conforme legislação brasileira.">
+    <meta property="og:image" content="https://colabseg.ctdol.com.br/colabsegv3/logo.png">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="COLABSEG - V3">
+    <meta name="twitter:description" content="Sistema de Colaboração para Segurança Pública com garantia de sigilo e anonimato conforme legislação brasileira.">
+    <meta name="twitter:image" content="https://colabseg.ctdol.com.br/colabsegv3/logo.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            padding: 20px;
+            font-size: 16px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 2px solid #ddd;
+            margin-bottom: 20px;
+        }
+        .header img {
+            height: 50px;
+            margin-right: 20px;
+        }
+        .header h1 {
+            font-size: 24px;
+            color: #4CAF50;
+            text-align: center;
+            flex-grow: 1;
+            margin: 0;
+        }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        p {
+            margin: 10px 0;
+        }
+        .button-container {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        .form-button {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .form-button:hover {
+            background-color: #45a049;
+        }
+        .consult-button {
+            background-color: #008CBA;
+            color: white;
+        }
+        .consult-button:hover {
+            background-color: #007bb5;
+        }
+        /* Acessibilidade */
+        .acessibilidade {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 10;
+        }
+        .acessibilidade button {
+            margin-right: 5px;
+            font-size: 14px;
+            padding: 8px;
+            border-radius: 4px;
+            background-color: #333;
+            color: white;
+        }
+        .acessibilidade button:hover {
+            background-color: #555;
+        }
+        /* Estilo para alto contraste */
+        .alto-contraste {
+            background-color: #000;
+            color: #FFF;
+        }
+        .alto-contraste .content {
+            background-color: #333;
+            color: #FFF;
+            box-shadow: none;
+        }
+        .alto-contraste a,
+        .alto-contraste button {
+            color: #FFF;
+        }
+        .alto-contraste .form-button {
+            background-color: #4CAF50;
+        }
+        .alto-contraste .consult-button {
+            background-color: #008CBA;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Controles de Acessibilidade -->
+    <div class="acessibilidade">
+        <button onclick="alterarFonte(1)" aria-label="Aumentar fonte">A+</button>
+        <button onclick="alterarFonte(-1)" aria-label="Diminuir fonte">A-</button>
+        <button onclick="alternarContraste()" aria-label="Alto contraste">Alto Contraste</button>
+    </div>
+
+    <div class="header">
+        <img src="logo.png" alt="Logo ColabSeg">
+        <h1>COLABSEG</h1>
+    </div>
+
+    <div class="content">
+        <h2>O COLABSEG</h2>
+        <p>O COLABSEG é um sistema de colaboração que permite a qualquer cidadão registrar e acompanhar sugestões, elogios, denúncias ou pedidos direcionados às forças de segurança pública. Ele foi desenvolvido para fortalecer a comunicação entre a comunidade e as autoridades, promovendo uma aproximação baseada em confiança, transparência e responsabilidade social. O sistema garante que todos os registros sejam tratados com sigilo e segurança, além de possibilitar o anonimato, caso o colaborador deseje.</p>
+
+        <h3>Tipos de Colaborações Disponíveis no COLABSEG</h3>
+        <h4>1. Denúncia</h4>
+        <p>As denúncias no COLABSEG são informações ou relatos de situações ou comportamentos que possam ameaçar a segurança e a ordem pública. Elas são enviadas por cidadãos que desejam contribuir para a segurança local, identificando eventuais riscos ou irregularidades.</p>
+        <p>A denúncia pode ser feita de forma anônima — o que significa que o cidadão não precisa fornecer dados pessoais identificáveis, caso prefira não se identificar. No entanto, o sistema coleta automaticamente dados técnicos, como o endereço IP e a data e hora da submissão, para garantir a rastreabilidade e evitar abusos. Isso ajuda a garantir a credibilidade das informações sem comprometer a privacidade do colaborador.</p>
+
+        <h4>2. Elogio</h4>
+        <p>O elogio é uma forma de reconhecer e valorizar as ações positivas realizadas pelos agentes e órgãos de segurança pública. Ao elogiar, o cidadão tem a oportunidade de expressar sua satisfação com atividades e ações policiais que contribuíram para a segurança da comunidade. Esses registros fortalecem o reconhecimento do bom trabalho realizado pelos profissionais de segurança, motivando-os a continuar servindo a sociedade com eficiência e respeito.</p>
+
+        <h4>3. Pedido</h4>
+        <p>Os pedidos, no contexto do COLABSEG, são solicitações feitas pelos cidadãos com base nos princípios do policiamento comunitário. Esse modelo de policiamento é baseado na cooperação entre a polícia e a comunidade, buscando atender às necessidades e preocupações específicas dos cidadãos. Os pedidos podem envolver, por exemplo, a presença policial em determinados horários, a instalação de câmeras de segurança em áreas críticas, ou outras necessidades que possam contribuir para a melhoria da segurança local.</p>
+
+        <p>O COLABSEG é, assim, uma ferramenta de apoio ao policiamento comunitário, oferecendo uma plataforma para que a comunidade seja ouvida e para que suas contribuições sejam consideradas na construção de um ambiente seguro e integrado.</p>
+
+        <h3>Importante</h3>
+        <p><strong>O COLABSEG não deve ser utilizado para pedidos emergenciais.</strong> Para emergências, o cidadão deve acionar diretamente os serviços especializados, conforme necessário:</p>
+        <ul>
+            <li>Polícia: Disque 190</li>
+            <li>Ambulância (Serviço de Emergência Médica): Disque 192</li>
+            <li>Bombeiros: Disque 193</li>
+        </ul>
+
+        <div class="button-container">
+            <a href="form_captcha.html"><button class="form-button">Acessar Formulário</button></a>
+            <a href="consultas_publi.php"><button class="consult-button">Consultar Status</button></a>
+        </div>
+    </div>
+
+    <!-- Scripts para Acessibilidade -->
+    <script>
+        function alterarFonte(tamanho) {
+            const currentSize = parseFloat(getComputedStyle(document.body).fontSize);
+            document.body.style.fontSize = (currentSize + tamanho) + 'px';
+        }
+
+        function alternarContraste() {
+            document.body.classList.toggle('alto-contraste');
+        }
+    </script>
+
+</body>
+</html>

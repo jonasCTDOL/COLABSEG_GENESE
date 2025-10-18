@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="cookies.css">
+    <title>ColabSeg</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --accessibility-bar-height: 50px;
+            --base-font-size: 16px;
+        }
+
+        html {
+            font-size: var(--base-font-size);
+        }
+
+        .accessibility-bar {
+            z-index: 1030;
+            height: var(--accessibility-bar-height);
+        }
+
+        .header-adjustment {
+            margin-top: var(--accessibility-bar-height);
+        }
+
+        .logo {
+            height: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .accessibility-bar {
+                height: auto;
+                min-height: var(--accessibility-bar-height);
+            }
+            
+            .header-adjustment {
+                margin-top: 0;
+            }
+        }
+
+        .high-contrast {
+            background-color: #000 !important;
+            color: #fff !important;
+        }
+
+        .high-contrast .btn-primary {
+            background-color: yellow !important;
+            color: #000 !important;
+            border-color: yellow !important;
+        }
+
+        .font-scale {
+            transition: font-size 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-scale">
+    <!-- Barra de Acessibilidade -->
+    <div class="accessibility-bar fixed-top bg-dark py-2">
+        <div class="container d-flex justify-content-end gap-2">
+            <button class="btn btn-sm btn-light" onclick="toggleContrast()">
+                Alto Contraste
+            </button>
+            <button class="btn btn-sm btn-light" onclick="increaseFontSize()">
+                A+
+            </button>
+            <button class="btn btn-sm btn-light" onclick="resetFontSize()">
+                A-
+            </button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-primary text-white py-4 header-adjustment">
+        <div class="container">
+            <div class="d-flex flex-column align-items-center">
+                <img src="colabseg.png" alt="Logo ColabSeg" class="logo mb-3">
+                <h1 class="h2 mb-0">ColabSeg</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="my-5">
+        <div class="container">
+            <nav class="d-flex flex-column flex-md-row gap-2 justify-content-center">
+                <a href="form.html" class="btn btn-lg btn-primary px-4 py-2">Formulário</a>
+                <a href="consulta-prot.php" class="btn btn-lg btn-primary px-4 py-2">Consulta</a>
+                <a href="admin.php" class="btn btn-lg btn-primary px-4 py-2">Administrador</a>
+            </nav>
+        </div>
+    </main>
+
+    <!-- SOBRE O COLABSEG -->
+    <div class="container">
+        <h2>O COLABSEG</h2>
+        <p>O COLABSEG é um sistema de colaboração que permite a qualquer cidadão registrar e acompanhar sugestões, elogios, denúncias ou pedidos direcionados às forças de segurança pública. Ele foi desenvolvido para fortalecer a comunicação entre a comunidade e as autoridades, promovendo uma aproximação baseada em confiança, transparência e responsabilidade social. O sistema garante que todos os registros sejam tratados com sigilo e segurança, além de possibilitar o anonimato, caso o colaborador deseje.</p>
+
+        <h3>Tipos de Colaborações Disponíveis no COLABSEG</h3>
+        <h4>1. Denúncia</h4>
+        <p>As denúncias no COLABSEG são informações ou relatos de situações ou comportamentos que possam ameaçar a segurança e a ordem pública. Elas são enviadas por cidadãos que desejam contribuir para a segurança local, identificando eventuais riscos ou irregularidades.</p>
+        <p>A denúncia pode ser feita de forma anônima — o que significa que o cidadão não precisa fornecer dados pessoais identificáveis, caso prefira não se identificar. No entanto, o sistema coleta automaticamente dados técnicos, como o endereço IP e a data e hora da submissão, para garantir a rastreabilidade e evitar abusos. Isso ajuda a garantir a credibilidade das informações sem comprometer a privacidade do colaborador.</p>
+
+        <h4>2. Elogio</h4>
+        <p>O elogio é uma forma de reconhecer e valorizar as ações positivas realizadas pelos agentes e órgãos de segurança pública. Ao elogiar, o cidadão tem a oportunidade de expressar sua satisfação com atividades e ações policiais que contribuíram para a segurança da comunidade. Esses registros fortalecem o reconhecimento do bom trabalho realizado pelos profissionais de segurança, motivando-os a continuar servindo a sociedade com eficiência e respeito.</p>
+
+        <h4>3. Pedido</h4>
+        <p>Os pedidos, no contexto do COLABSEG, são solicitações feitas pelos cidadãos com base nos princípios do policiamento comunitário. Esse modelo de policiamento é baseado na cooperação entre a polícia e a comunidade, buscando atender às necessidades e preocupações específicas dos cidadãos. Os pedidos podem envolver, por exemplo, a presença policial em determinados horários, a instalação de câmeras de segurança em áreas críticas, ou outras necessidades que possam contribuir para a melhoria da segurança local.</p>
+
+        <p>O COLABSEG é, assim, uma ferramenta de apoio ao policiamento comunitário, oferecendo uma plataforma para que a comunidade seja ouvida e para que suas contribuições sejam consideradas na construção de um ambiente seguro e integrado.</p>
+
+        <h3>Importante</h3>
+        <p><strong>O COLABSEG não deve ser utilizado para pedidos emergenciais.</strong> Para emergências, o cidadão deve acionar diretamente os serviços especializados, conforme necessário:</p>
+        <ul>
+            <li>Polícia: Disque 190</li>
+            <li>Ambulância (Serviço de Emergência Médica): Disque 192</li>
+            <li>Bombeiros: Disque 193</li>
+        </ul>
+    </div>
+    <!-- SOBRE O COLABSEG -->
+
+    <!-- Banner de Cookies -->
+    <div id="cookie-banner">
+        <div class="cookie-content">
+            <p>Este site usa cookies para melhorar sua experiência. Ao continuar navegando, você concorda com a nossa <a href="/politica-de-privacidade.html">política de privacidade</a>.</p>
+            <button id="accept-cookies">Aceitar</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-3">
+        <div class="container">
+            <p class="mb-0 text-center">&copy; 2024 ColabSeg</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Controle de Fonte
+        const minFontSize = 14;
+        const maxFontSize = 22;
+        const step = 2;
+
+        function increaseFontSize() {
+            let currentSize = parseInt(getComputedStyle(document.documentElement).fontSize);
+            if(currentSize < maxFontSize) {
+                document.documentElement.style.fontSize = (currentSize + step) + 'px';
+                localStorage.setItem('fontSize', currentSize + step);
+            }
+            updateAriaLive('Tamanho da fonte aumentado para ' + (currentSize + step) + 'px');
+        }
+
+        function resetFontSize() {
+            let currentSize = parseInt(getComputedStyle(document.documentElement).fontSize);
+            if(currentSize > minFontSize) {
+                document.documentElement.style.fontSize = (currentSize - step) + 'px';
+                localStorage.setItem('fontSize', currentSize - step);
+            }
+            updateAriaLive('Tamanho da fonte reduzido para ' + (currentSize - step) + 'px');
+        }
+
+        // Contraste
+        function toggleContrast() {
+            document.body.classList.toggle('high-contrast');
+            const isHighContrast = document.body.classList.contains('high-contrast');
+            localStorage.setItem('highContrast', isHighContrast);
+            updateAriaLive(isHighContrast ? 'Modo alto contraste ativado' : 'Modo alto contraste desativado');
+        }
+
+        // Acessibilidade
+        function updateAriaLive(message) {
+            const liveRegion = document.getElementById('aria-live');
+            liveRegion.textContent = message;
+            setTimeout(() => liveRegion.textContent = '', 3000);
+        }
+
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', () => {
+            // Carregar tamanho da fonte
+            const savedFontSize = localStorage.getItem('fontSize');
+            if(savedFontSize) {
+                document.documentElement.style.fontSize = savedFontSize + 'px';
+            }
+
+            // Carregar contraste
+            if(localStorage.getItem('highContrast') === 'true') {
+                document.body.classList.add('high-contrast');
+            }
+        });
+
+        // Ajuste do header
+        function adjustHeaderMargin() {
+            const header = document.querySelector('header');
+            const accessibilityBar = document.querySelector('.accessibility-bar');
+            
+            if(window.innerWidth <= 768) {
+                const barHeight = accessibilityBar.offsetHeight;
+                header.style.marginTop = `${barHeight}px`;
+            } else {
+                header.style.marginTop = null;
+            }
+        }
+
+        window.addEventListener('load', adjustHeaderMargin);
+        window.addEventListener('resize', adjustHeaderMargin);
+
+        // Função para verificar se o cookie foi aceito
+        function checkCookieConsent() {
+            const consent = localStorage.getItem('cookieConsent');
+            if (!consent) {
+                document.getElementById('cookie-banner').style.display = 'block';
+            }
+        }
+
+        // Função para salvar o consentimento no armazenamento local
+        function acceptCookies() {
+            localStorage.setItem('cookieConsent', 'accepted');
+            document.getElementById('cookie-banner').style.display = 'none';
+        }
+
+        // Adicionar evento ao botão de aceitar
+        document.getElementById('accept-cookies').addEventListener('click', acceptCookies);
+
+        // Verificar consentimento ao carregar a página
+        window.onload = checkCookieConsent;
+    </script>
+
+    <!-- Região ARIA Live -->
+    <div id="aria-live" aria-live="polite" class="visually-hidden"></div>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+</body>
+</html>

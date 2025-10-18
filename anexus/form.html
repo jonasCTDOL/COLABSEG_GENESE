@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Teste de Envio de E-mail com Anexos</title>
+</head>
+<body>
+    <form id="emailTestForm" action="enviar_email_teste.php" method="post" enctype="multipart/form-data">
+        <label for="anexo">Escolha até 10 arquivos para anexar:</label>
+        <input type="file" name="anexo[]" id="anexo" multiple required>
+        <button type="submit">Enviar E-mail</button>
+    </form>
+</body>
+</html>

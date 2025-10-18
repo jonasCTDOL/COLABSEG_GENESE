@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sigilo e Anonimato - ColabSeg V2</title>
+
+    <!-- Open Graph para compartilhamento -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://colabseg.ctdol.com.br/colabsegv3/">
+    <meta property="og:title" content="COLABSEG - V3">
+    <meta property="og:description" content="Sistema de Colaboração para Segurança Pública com garantia de sigilo e anonimato conforme legislação brasileira.">
+    <meta property="og:image" content="https://colabseg.ctdol.com.br/colabsegv3/colabsegv3.png">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="COLABSEG - V3">
+    <meta name="twitter:description" content="Sistema de Colaboração para Segurança Pública com garantia de sigilo e anonimato conforme legislação brasileira.">
+    <meta name="twitter:image" content="https://colabseg.ctdol.com.br/colabsegv3/colabsegv3.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            padding: 20px;
+            font-size: 16px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 2px solid #ddd;
+            margin-bottom: 20px;
+        }
+        .header img {
+            height: 50px;
+            margin-right: 20px;
+        }
+        .header h1 {
+            font-size: 24px;
+            color: #4CAF50;
+            text-align: center;
+            flex-grow: 1;
+            margin: 0;
+        }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        p {
+            margin: 10px 0;
+        }
+        .button-container {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        .form-button {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .form-button:hover {
+            background-color: #45a049;
+        }
+        .consult-button {
+            background-color: #008CBA;
+            color: white;
+        }
+        .consult-button:hover {
+            background-color: #007bb5;
+        }
+        /* Acessibilidade */
+        .acessibilidade {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 10;
+        }
+        .acessibilidade button {
+            margin-right: 5px;
+            font-size: 14px;
+            padding: 8px;
+            border-radius: 4px;
+            background-color: #333;
+            color: white;
+        }
+        .acessibilidade button:hover {
+            background-color: #555;
+        }
+        /* Estilo para alto contraste */
+        .alto-contraste {
+            background-color: #000;
+            color: #FFF;
+        }
+        .alto-contraste .content {
+            background-color: #333;
+            color: #FFF;
+            box-shadow: none;
+        }
+        .alto-contraste a,
+        .alto-contraste button {
+            color: #FFF;
+        }
+        .alto-contraste .form-button {
+            background-color: #4CAF50;
+        }
+        .alto-contraste .consult-button {
+            background-color: #008CBA;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Controles de Acessibilidade -->
+    <div class="acessibilidade">
+        <button onclick="alterarFonte(1)" aria-label="Aumentar fonte">A+</button>
+        <button onclick="alterarFonte(-1)" aria-label="Diminuir fonte">A-</button>
+        <button onclick="alternarContraste()" aria-label="Alto contraste">Alto Contraste</button>
+    </div>
+
+    <div class="header">
+        <img src="logo.png" alt="Logo ColabSeg">
+        <h1>COLABSEG</h1>
+    </div>
+    
+    <div class="button-container">
+            <a href="HML_form.html"><button class="form-button">Acessar Formulário PARA COLABORAÇÃO</button></a>
+            <a href="consultas_publi.php"><button class="consult-button">Consultar Status</button></a>
+    </div>
+
+    <!-- Scripts para Acessibilidade -->
+    <script>
+        function alterarFonte(tamanho) {
+            const currentSize = parseFloat(getComputedStyle(document.body).fontSize);
+            document.body.style.fontSize = (currentSize + tamanho) + 'px';
+        }
+
+        function alternarContraste() {
+            document.body.classList.toggle('alto-contraste');
+        }
+    </script>
+
+</body>
+</html>

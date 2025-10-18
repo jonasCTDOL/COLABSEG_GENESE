@@ -1,0 +1,20 @@
+[09-Feb-2025 08:50:57 America/Fortaleza] PHP Warning:  require(conexao.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php on line 3
+[09-Feb-2025 08:50:57 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php on line 3
+[09-Feb-2025 08:51:12 America/Fortaleza] PHP Warning:  require(conexao.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php on line 3
+[09-Feb-2025 08:51:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php on line 3
+[09-Feb-2025 08:51:27 America/Fortaleza] PHP Warning:  require(conexao.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/painel/dashboard.php on line 3
+[09-Feb-2025 08:51:27 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/painel/dashboard.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/painel/dashboard.php on line 3
+[09-Feb-2025 08:52:01 America/Fortaleza] PHP Warning:  require(conexao.php): Failed to open stream: No such file or directory in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php on line 3
+[09-Feb-2025 08:52:01 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required 'conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home3/ctdolc07/colabseg.ctdol.com.br/painel/index.php on line 3

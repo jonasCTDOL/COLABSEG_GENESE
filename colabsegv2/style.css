@@ -1,0 +1,114 @@
+/* Layout Geral */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+main.form-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+    color: #333;
+}
+
+/* Formulário */
+form fieldset {
+    border: none;
+    margin: 15px 0;
+    padding: 0;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="checkbox"],
+form select,
+form textarea,
+form button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background-color: #0056b3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #004494;
+}
+
+/* Mapa */
+.map {
+    height: 300px;
+    margin-top: 8px;
+    border-radius: 8px;
+}
+
+.location-display {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Controles de Acessibilidade */
+.acessibilidade {
+    display: flex;
+    justify-content: flex-end;
+    margin: 10px;
+}
+
+.acessibilidade button {
+    margin-left: 5px;
+    padding: 8px;
+    font-size: 16px;
+    background-color: #0056b3;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.acessibilidade button:hover {
+    background-color: #004494;
+}
+
+/* Alto Contraste */
+.alto-contraste {
+    background-color: #000;
+    color: #FFF;
+}
+
+.alto-contraste a {
+    color: #FFD700;
+}
+/* CSS - style.css */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5em; /* Espaço entre o checkbox e o texto */
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin: 0; /* Remove qualquer margem padrão */
+}
+/* CSS */
+input[type="checkbox"] {
+    transform: scale(1.5); /* Aumenta o tamanho em 1.5x */
+    -webkit-transform: scale(2.5); /* Suporte para navegadores mais antigos */
+    margin-right: 0.5em; /* Adiciona espaço entre o checkbox e o texto */
+}
