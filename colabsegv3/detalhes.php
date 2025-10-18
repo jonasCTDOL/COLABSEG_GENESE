@@ -27,16 +27,17 @@ function obterColaboracao($pdo, $id) {
 }
 
 // Função para enviar email com anexos
-function enviarEmail($to, $subject, $colaboracao, $attachments = []) {
+function enviarEmail($pdo, $to, $subject, $colaboracao, $attachments = []) {
+    global $smtp_host, $smtp_user, $smtp_pass, $smtp_port; // Puxa as variáveis globais do config.php
     $mail = new PHPMailer(true);
     try {
         $mail->isSMTP();
-        $mail->Host       = 'mail.ctdol.com.br';
+        $mail->Host       = $smtp_host;
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'anexus@ctdol.com.br';
-        $mail->Password   = '1@Sargento2024';
+        $mail->Username   = $smtp_user;
+        $mail->Password   = $smtp_pass;
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
-        $mail->Port       = 587;
+        $mail->Port       = $smtp_port;
 
         $mail->setFrom('anexus@ctdol.com.br', 'COLABSEG');
         $mail->addAddress($to);
@@ -52,16 +53,15 @@ function enviarEmail($to, $subject, $colaboracao, $attachments = []) {
                        <p><strong>Tipo de Colaboração:</strong> {$colaboracao['tipo_colaboracao']}</p>
                        <p><strong>Coordenadas:</strong> {$colaboracao['coordenadas']}</p>
                        <p><strong>Endereço:</strong> {$colaboracao['rua']}, {$colaboracao['numero']} - {$colaboracao['bairro']}, {$colaboracao['cidade']} - {$colaboracao['estado']}</p>
-                       <p><strong>Ponto de Referência:</strong> {$colaboracao['ponto_referencia']}</p>
+                       <p><strong>Ponto de Referência:</strong> " . htmlspecialchars($colaboracao['ponto_referencia']) . "</p>
                        <p><strong>Descrição:</strong> " . nl2br(htmlspecialchars($colaboracao['descricao'])) . "</p>
-                       <p><strong>IP Address:</strong> {$colaboracao['ip_address']}</p>
-                       <p><strong>Criado em:</strong> {$colaboracao['created_at']}</p>
-                       <p><strong>Status:</strong> {$colaboracao['status']}</p>
-                       <p><strong>Observações:</strong> " . nl2br(htmlspecialchars($colaboracao['observacoes'])) . "</p>";
+                       <p><strong>Criado em:</strong> " . htmlspecialchars($colaboracao['created_at']) . "</p>
+                       <p><strong>Observações Atuais:</strong> " . nl2br(htmlspecialchars($colaboracao['observacoes'])) . "</p>";
 
         // Adiciona os anexos
         foreach ($attachments as $attachment) {
-            $filePath = __DIR__ . '/' . $attachment; // Ajusta o caminho se necessário
+            // Caminho relativo à raiz do projeto, não ao diretório atual
+            $filePath = dirname(__DIR__) . '/' . $attachment;
             if (file_exists($filePath)) {
                 $mail->addAttachment($filePath);
             }
@@ -70,6 +70,7 @@ function enviarEmail($to, $subject, $colaboracao, $attachments = []) {
         $mail->send();
         return true;
     } catch (Exception $e) {
+        error_log("Erro no PHPMailer: " . $mail->ErrorInfo);
         return false;
     }
 }
@@ -102,7 +103,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $subject = "Detalhes de REGISTRO COLABSEG #$colaboracao_id";
         $attachments = !empty($colaboracao['files']) ? json_decode($colaboracao['files'], true) : [];
         
-        if (enviarEmail($email_destinatario, $subject, $colaboracao, $attachments)) {
+        if (enviarEmail($pdo, $email_destinatario, $subject, $colaboracao, $attachments)) {
             registrarAuditoria($pdo, $_SESSION['user_id'], $_SESSION['username'], "Enviou email para '$email_destinatario'", $colaboracao_id);
         }
     }
@@ -126,9 +127,136 @@ $atividades = obterRegistroDeAtividades($pdo, $colaboracao_id);
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detalhes da Colaboração</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        header a, header button {
+            background-color: #3498db;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+            border-radius: 5px;
+        }
+
+        header a:hover, header button:hover {
+            background-color: #2980b9;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        strong {
+            color: #2c3e50;
+        }
+
+        /* Formulário */
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+
+        select, textarea, input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+            height: 100px;
+        }
+
+        button[type="submit"] {
+            background-color: #27ae60;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #219653;
+        }
+
+        /* Registro de Atividades */
+        .atividades {
+            margin-top: 30px;
+        }
+
+        .atividade-item {
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-left: 4px solid #3498db;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .atividade-item small {
+            color: #777;
+        }
+
+        /* Links de Anexos */
+        a[target="_blank"] {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a[target="_blank"]:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -158,18 +286,20 @@ $atividades = obterRegistroDeAtividades($pdo, $colaboracao_id);
     echo "Nenhum arquivo anexado.";
 }
 ?></p>
-
-        <p><strong>IP Address:</strong> <?= htmlspecialchars($colaboracao['ip_address']) ?></p>
+        <!--<p><strong>IP Address:</strong> <?= htmlspecialchars($colaboracao['ip_address']) ?></p>  NÃO EXPOR O IP DO REGISTRO-->
         <p><strong>Criado em:</strong> <?= htmlspecialchars($colaboracao['created_at']) ?></p>
         <p><strong>Status:</strong> <?= htmlspecialchars($colaboracao['status']) ?></p>
         <p><strong>Observações:</strong> <?= nl2br(htmlspecialchars($colaboracao['observacoes'])) ?></p>
 
         <form action="" method="post">
-            <label for="status">Status:</label>
+            <label for="status">Atualizar Status:</label>
             <select name="status" id="status">
                 <option value="aguardando" <?= $colaboracao['status'] == 'aguardando' ? 'selected' : '' ?>>Aguardando</option>
-                <option value="atendido" <?= $colaboracao['status'] == 'atendido' ? 'selected' : '' ?>>atendido</option>
-                <option value="irrelevante" <?= $colaboracao['status'] == 'irrelevante' ? 'selected' : '' ?>>Irrelevante</option>
+                <option value="atendido" <?= $colaboracao['status'] == 'atendido' ? 'selected' : '' ?>>Atendido</option>
+                <option value="CONCLUIDO" <?= $colaboracao['status'] == 'CONCLUIDO' ? 'selected' : '' ?>>CONCLUÍDO</option>
+                <option value="ACOLHIDO" <?= $colaboracao['status'] == 'ACOLHIDO' ? 'selected' : '' ?>>ACOLHIDO</option>
+                <option value="ENCAMINHADO_SETOR_RESPONSAVEL" <?= $colaboracao['status'] == 'ENCAMINHADO_SETOR_RESPONSAVEL' ? 'selected' : '' ?>>ENCAMINHADO AO SETOR RESPONSÁVEL</option>
+                <option value="RESOLVIDO" <?= $colaboracao['status'] == 'RESOLVIDO' ? 'selected' : '' ?>>RESOLVIDO</option>
             </select>
 
             <label for="observacoes">Observações:</label>
@@ -181,10 +311,16 @@ $atividades = obterRegistroDeAtividades($pdo, $colaboracao_id);
             <button type="submit">Atualizar Registro</button>
         </form>
 
-        <h2>Registro de Atividades</h2>
-        <?php foreach ($atividades as $atividade) : ?>
-            <p><?= htmlspecialchars($atividade['timestamp']) ?> - <?= htmlspecialchars($atividade['username']) ?>: <?= htmlspecialchars($atividade['action']) ?></p>
-        <?php endforeach; ?>
+        <div class="atividades">
+            <h2>Registro de Atividades</h2>
+            <?php foreach ($atividades as $atividade) : ?>
+                <div class="atividade-item">
+                    <small><?= htmlspecialchars($atividade['timestamp']) ?></small>
+                    <strong><?= htmlspecialchars($atividade['username']) ?>:</strong>
+                    <?= htmlspecialchars($atividade['action']) ?>
+                </div>
+            <?php endforeach; ?>
+        </div>
     </main>
 </body>
 </html>
